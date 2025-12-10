@@ -1,0 +1,21 @@
+# Python bytecode files
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Logs
+*.log
+
+# PyCharm/VS Code settings
+.idea/
+.vscode/
+
+
+cifar-10-batches-py
+debug_outputs
+*.pt
+*.png
+*.tar.gz
